@@ -1,16 +1,30 @@
-## Hi there 👋
+# Selam, Ben Alp Eren! 👋
 
-<!--
-**AlpErenSoftware/AlpErenSoftware** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Yazılım Geliştirici | Algoritma Meraklısı
 
-Here are some ideas to get you started:
+Şu an **Algoritmalar ve Programlama** üzerine yoğunlaşmış durumdayım. Kodun sadece çalışmasıyla yetinmem; optimize ve profesyonel standartlarda olması için uğraşırım. GitHub profilim, öğrenme sürecimin ve inşa ettiğim çözümlerin bir günlüğüdür.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Nelerle Uğraşıyorum?
+
+- 💻 **Diller:** Python, Java, Html
+- 🧠 **Veri Yapıları:** Binary Search Trees, Linked Lists, Stacks & Queues (Üzerinde titizlikle durduğum konular)
+- 🎯 **Hedef:** Temiz kod (Clean Code) prensiplerini her projeye entegre ederek öğrenme ve gelişme sürecime devam etmek.
+
+---
+
+### 📂 Öne Çıkan Çalışmalarım
+
+- [Algorithm-and-Programming-102](https://github.com/AlpErenSoftware/algorithm-and-programming-102) - Veri yapıları ve algoritmalar üzerine kapsamlı bir çalışma (BST, Linked Lists vb.).
+
+---
+
+### 📫 Bana Ulaşın
+
+- **LinkedIn:** www.linkedin.com/in/alp-eren-aydın
+- **E-posta:** aydinalperenyazilim@gmail.com
+
+---
+
+> "Kodun çalışıyor olması, işinin bittiği değil; sadece başladığı anlamına gelir. Temiz kod, bir seçenek değil, zorunluluktur."
