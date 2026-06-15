@@ -9,7 +9,6 @@
 ### 🛠️ Nelerle Uğraşıyorum?
 
 - 💻 **Diller:** Python, Java, Html
-- 🧠 **Veri Yapıları:** Binary Search Trees, Linked Lists, Stacks & Queues (Üzerinde titizlikle durduğum konular)
 - 🎯 **Hedef:** Temiz kod (Clean Code) prensiplerini her projeye entegre ederek öğrenme ve gelişme sürecime devam etmek.
 
 ---
